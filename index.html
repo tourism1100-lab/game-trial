@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RidgeLine Expeditions — Guided Adventure Tourism</title>
+  <meta
+    name="description"
+    content="Small-group alpine trekking, glacial kayaking, canyon climbing, and backcountry expeditions guided by certified mountain leaders."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="RidgeLine Expeditions Home">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="8" fill="#17302d" stroke="#d96b27" stroke-width="1.5" />
+          <path d="M7 25 L15.5 11 L21 19.5 L24.5 14.5 L29 25 Z" fill="#f5f4f0" />
+          <circle cx="25.5" cy="9.5" r="2.2" fill="#d96b27" />
+        </svg>
+        <span class="brand-text">
+          <strong>RidgeLine</strong>
+          <span>Expeditions</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#expeditions">Expeditions</a>
+        <a href="#disciplines">Disciplines</a>
+        <a href="#ethos">Our Ethos</a>
+        <a href="#stories">Field Notes</a>
+        <a href="#faq">Readiness</a>
+        <a href="#book" class="btn btn-sm btn-accent">Plan a Trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <img
+        src="images/hero-alpine.svg"
+        alt="Mountaineers trekking across a high alpine ridge at golden hour"
+        class="hero-bg"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <p class="eyebrow">Small-Group Backcountry &amp; Alpine Guiding</p>
+        <h1>Go Beyond the Marked Map.</h1>
+        <p class="hero-lead">
+          Human-powered expeditions across Patagonia, the Lofoten fjords, Wadi Rum, and the high Dolomites.
+          Max eight guests per departure, led by IFMGA-certified mountain and sea guides.
+        </p>
+        <div class="hero-actions">
+          <a href="#expeditions" class="btn btn-accent">Explore Expeditions</a>
+          <a href="#book" class="btn btn-ghost">Request 2027 Dates</a>
+        </div>
+      </div>
+
+      <div class="hero-metrics">
+        <div class="container metrics-grid">
+          <div class="metric-item">
+            <strong>18 Wild Corridors</strong>
+            <span>Across 5 continents</span>
+          </div>
+          <div class="metric-item">
+            <strong>6 : 1 Max Ratio</strong>
+            <span>Guest-to-guide standard</span>
+          </div>
+          <div class="metric-item">
+            <strong>100% Local Crews</strong>
+            <span>Fair-wage regional outfitters</span>
+          </div>
+          <div class="metric-item">
+            <strong>Garmin &amp; SatCom</strong>
+            <span>24/7 basecamp telemetry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expeditions Showcase with Pure CSS Filter Tabs -->
+    <section id="expeditions" class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow-dark">2026 / 2027 Departures</p>
+            <h2>Featured Expeditions</h2>
+          </div>
+          <p class="section-intro">
+            Filter routes by terrain discipline to find the right pace, elevation, and seasonal window.
+          </p>
+        </div>
+
+        <!-- CSS-Only Filter Controls -->
+        <div class="filter-wrapper">
+          <input type="radio" name="region" id="filter-all" class="filter-input" checked />
+          <input type="radio" name="region" id="filter-alpine" class="filter-input" />
+          <input type="radio" name="region" id="filter-water" class="filter-input" />
+          <input type="radio" name="region" id="filter-canyon" class="filter-input" />
+
+          <div class="filter-bar" role="tablist" aria-label="Filter expeditions by terrain">
+            <label for="filter-all" class="filter-pill">All Routes (6)</label>
+            <label for="filter-alpine" class="filter-pill">Alpine &amp; Ice</label>
+            <label for="filter-water" class="filter-pill">Fjord &amp; Sea</label>
+            <label for="filter-canyon" class="filter-pill">Canyon &amp; Trail</label>
+          </div>
+
+          <div class="expedition-grid">
+            <!-- Card 1 -->
+            <article class="exp-card" data-category="alpine">
+              <div class="exp-media">
+                <img
+                  src="images/expedition-glacier.svg"
+                  alt="Roped alpine team traversing a blue glacier beneath jagged peaks"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-technical">Technical</span>
+                <span class="exp-region">Patagonia, Chile</span>
+              </div>
+              <div class="exp-body">
+                <h3>Southern Icefield Glacier Traverse</h3>
+                <p>
+                  Six days on crampons crossing wind-carved seracs, sleeping on snow platforms beside the Fitz Roy massif.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>9 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Elevation</dt>
+                    <dd>2,850 m</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Nov – Mar</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$3,450</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="exp-card" data-category="water">
+              <div class="exp-media">
+                <img
+                  src="images/expedition-kayak.svg"
+                  alt="Sea kayaker gliding through a misty granite fjord"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-moderate">Moderate</span>
+                <span class="exp-region">Lofoten, Norway</span>
+              </div>
+              <div class="exp-body">
+                <h3>Arctic Fjord &amp; Sea Kayak Crossing</h3>
+                <p>
+                  Paddle between sheer granite sea cliffs, camp on white-sand coves above the Arctic Circle, and summit coastal ridges.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>7 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Distance</dt>
+                    <dd>95 km</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Jun – Aug</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$2,890</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="exp-card" data-category="canyon">
+              <div class="exp-media">
+                <img
+                  src="images/expedition-canyon.svg"
+                  alt="Climber ascending sunlit sandstone canyon walls at sunrise"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-challenging">Challenging</span>
+                <span class="exp-region">Wadi Rum, Jordan</span>
+              </div>
+              <div class="exp-body">
+                <h3>Red Sandstone Spires &amp; Canyon Ascent</h3>
+                <p>
+                  Multi-pitch desert rock routes combined with camel-supported backcountry camps beneath star-dense desert skies.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>6 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Grade</dt>
+                    <dd>5.8 – 5.10a</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Oct – Apr</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$2,240</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="exp-card" data-category="alpine">
+              <div class="exp-media">
+                <img
+                  src="images/expedition-camp.svg"
+                  alt="Glowing expedition tent pitched beside a twilight alpine tarn"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-challenging">Challenging</span>
+                <span class="exp-region">Dolomites, Italy</span>
+              </div>
+              <div class="exp-body">
+                <h3>Alta Via High-Pass &amp; Via Ferrata</h3>
+                <p>
+                  Link limestone ridges on exposed iron-rung ladders by day and recover in timber-built alpine rifugios each evening.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>8 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Elevation</dt>
+                    <dd>3,150 m</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Jul – Sep</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$2,680</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="exp-card" data-category="canyon">
+              <div class="exp-media">
+                <img
+                  src="images/expedition-trail.svg"
+                  alt="Trail runner moving along a forested mountain ridge at dawn"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-moderate">Moderate</span>
+                <span class="exp-region">Mustang, Nepal</span>
+              </div>
+              <div class="exp-body">
+                <h3>Upper Mustang Fastpack &amp; Ridge Trail</h3>
+                <p>
+                  Move light along ancient salt-trade singletrack through ochre canyons, cliff monasteries, and 4,200-meter passes.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>10 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Distance</dt>
+                    <dd>142 km</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Apr – Oct</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$3,120</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="exp-card" data-category="water">
+              <div class="exp-media">
+                <img
+                  src="images/hero-alpine.svg"
+                  alt="Coastal ridge overlooking glacial bays and distant snowy peaks"
+                  loading="lazy"
+                />
+                <span class="exp-badge badge-challenging">Challenging</span>
+                <span class="exp-region">Kenai Fjords, Alaska</span>
+              </div>
+              <div class="exp-body">
+                <h3>Tidewater Glacier Sea &amp; Ridge Combo</h3>
+                <p>
+                  Kayak past calving blue icebergs before bushwhacking up wildflower moraines to panoramic coastal ridge camps.
+                </p>
+                <dl class="exp-specs">
+                  <div>
+                    <dt>Duration</dt>
+                    <dd>7 Days</dd>
+                  </div>
+                  <div>
+                    <dt>Distance</dt>
+                    <dd>78 km</dd>
+                  </div>
+                  <div>
+                    <dt>Season</dt>
+                    <dd>Jun – Aug</dd>
+                  </div>
+                </dl>
+                <div class="exp-footer">
+                  <span class="exp-price">From <strong>$3,290</strong></span>
+                  <a href="#book" class="link-arrow">Reserve spot &rarr;</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disciplines Band -->
+    <section id="disciplines" class="section section-dark">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Core Terrain Disciplines</p>
+            <h2>Built Around Four Elements</h2>
+          </div>
+          <p class="section-intro section-intro-light">
+            Every itinerary balances technical progression with deep camp craft and zero-rush pacing.
+          </p>
+        </div>
+
+        <div class="discipline-grid">
+          <article class="discipline-card">
+            <span class="discipline-num">01</span>
+            <h3>Alpine &amp; Glacier</h3>
+            <p>Rope-team travel, crampon technique, and high-camp acclimatization led by certified UIAGM mountaineers.</p>
+          </article>
+          <article class="discipline-card">
+            <span class="discipline-num">02</span>
+            <h3>Sea Kayak &amp; Fjord</h3>
+            <p>Multi-day expedition touring in composite sea kayaks with tidal navigation and cold-water safety drysuits.</p>
+          </article>
+          <article class="discipline-card">
+            <span class="discipline-num">03</span>
+            <h3>Desert &amp; Canyon</h3>
+            <p>Traditional crack climbing, canyon rappels, and star-lit bivouacs across arid sandstone cathedrals.</p>
+          </article>
+          <article class="discipline-card">
+            <span class="discipline-num">04</span>
+            <h3>Ridge Fastpacking</h3>
+            <p>Ultralight stage trekking and mountain running between remote valleys with luggage transferred ahead.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ethos & Safety Split -->
+    <section id="ethos" class="section section-sand">
+      <div class="container ethos-grid">
+        <div class="ethos-visual">
+          <img
+            src="images/expedition-camp.svg"
+            alt="Illuminated alpine basecamp tent pitched beside a mountain lake at dusk"
+          />
+          <div class="telemetry-card">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <div>
+              <strong>Chamonix &amp; El Chaltén Ops</strong>
+              <span>Live satellite weather routing &amp; evacuation cover</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ethos-copy">
+          <p class="eyebrow eyebrow-dark">Why RidgeLine</p>
+          <h2>Self-Reliance Backed by Seasoned Craft</h2>
+          <p class="ethos-lead">
+            We strip out resort gimmicks and crowded bus loops. Instead, you travel in tight crews with guides who know
+            every drainage, snow bridge, and local weather shift firsthand.
+          </p>
+
+          <ul class="ethos-list">
+            <li>
+              <strong>Small-Team Autonomy</strong>
+              <span>Capped at 6–8 guests so camps leave minimal footprint and decisions stay nimble.</span>
+            </li>
+            <li>
+              <strong>Pre-Trip Conditioning Plans</strong>
+              <span>Receive a 10-week terrain-specific training schedule and gear shakedown call before departure.</span>
+            </li>
+            <li>
+              <strong>Regional Conservation Pledge</strong>
+              <span>5% of every booking funds trail restoration and glacier monitoring in the host valley.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field Notes / Testimonials -->
+    <section id="stories" class="section section-light">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow eyebrow-dark">Field Dispatches</p>
+            <h2>Voices From the Ridge</h2>
+          </div>
+        </div>
+
+        <div class="stories-grid">
+          <blockquote class="story-card">
+            <p>
+              “Waking up to windless reflections in the Lofoten fjords before paddling beneath thousand-meter granite walls
+              changed how I measure a holiday. Nothing felt staged.”
+            </p>
+            <footer>
+              <strong>Elena Rostova</strong>
+              <span>Arctic Fjord Crossing &bull; July 2026</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="story-card">
+            <p>
+              “Our guide spotted an incoming Patagonian storm 36 hours early, rerouted us onto a sheltered moraine camp,
+              and turned a weather hold into an unforgettable ice-craft clinic.”
+            </p>
+            <footer>
+              <strong>Marcus Chen</strong>
+              <span>Southern Icefield Traverse &bull; January 2026</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="story-card">
+            <p>
+              “I joined Upper Mustang solo and left with five lifelong trail partners. The pacing, food, and quiet mornings
+              on 4,000-meter ridges were unmatched.”
+            </p>
+            <footer>
+              <strong>Nadia Al-Mansoor</strong>
+              <span>Upper Mustang Fastpack &bull; May 2026</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion (Pure HTML <details>) -->
+    <section id="faq" class="section section-sand">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="eyebrow eyebrow-dark">Expedition Readiness</p>
+          <h2>Before You Pack</h2>
+          <p>
+            Clear answers on technical prerequisites, group equipment, and solo bookings.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>Do I need prior mountaineering or kayaking experience?</summary>
+            <p>
+              Moderate routes such as the Lofoten Crossing and Upper Mustang require solid aerobic fitness rather than
+              technical certifications. Technical trips include a mandatory gear-skills check during booking.
+            </p>
+          </details>
+          <details>
+            <summary>What technical equipment is included in the expedition fee?</summary>
+            <p>
+              Four-season expedition tents, stoves, group safety ropes, satellite communicators, sea kayaks, drysuits,
+              and camp meals are all included. Personal layers, boots, and sleeping bags follow our provided checklist.
+            </p>
+          </details>
+          <details>
+            <summary>Can I join as a solo traveler?</summary>
+            <p>
+              Over 60% of RidgeLine guests book solo. We pair tentmates by preference at no single-supplement cost, with
+              optional private tent upgrades available on non-glacier routes.
+            </p>
+          </details>
+          <details>
+            <summary>How do weather delays or route reroutes work?</summary>
+            <p>
+              Every departure includes a built-in buffer day and pre-scouted secondary objectives so safety never feels
+              rushed if alpine conditions shift.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Inquiry Form -->
+    <section id="book" class="section section-dark">
+      <div class="container book-grid">
+        <div class="book-copy">
+          <p class="eyebrow">Start Planning</p>
+          <h2>Reserve a Departure or Request a Custom Route</h2>
+          <p>
+            Tell us your target terrain and season. A lead guide from that region will reply within 24 hours with exact
+            route dossiers, available berths, and training notes.
+          </p>
+          <div class="basecamp-note">
+            <span>Direct Operations Desk</span>
+            <strong>dispatch@ridgeline-expeditions.example</strong>
+            <span>Chamonix Basecamp &bull; 45.9237&deg; N, 6.8694&deg; E</span>
+          </div>
+        </div>
+
+        <form class="book-form" action="#book" method="get">
+          <div class="form-row">
+            <label for="full-name">Full Name</label>
+            <input id="full-name" name="name" type="text" placeholder="Jordan Mercer" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="jordan@example.com" required />
+          </div>
+
+          <div class="form-split">
+            <div class="form-row">
+              <label for="route">Target Expedition</label>
+              <select id="route" name="route">
+                <option value="patagonia">Southern Icefield Traverse</option>
+                <option value="lofoten">Arctic Fjord Kayak Crossing</option>
+                <option value="wadi-rum">Wadi Rum Sandstone Ascent</option>
+                <option value="dolomites">Dolomites High-Pass Ferrata</option>
+                <option value="mustang">Upper Mustang Fastpack</option>
+                <option value="kenai">Kenai Tidewater Sea &amp; Ridge</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="party-size">Party Size</label>
+              <select id="party-size" name="party">
+                <option value="1">Solo Traveler (1)</option>
+                <option value="2">Pair (2)</option>
+                <option value="3-4">Small Crew (3–4)</option>
+                <option value="private">Private Departure (5–8)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="notes">Experience &amp; Target Window</label>
+            <textarea
+              id="notes"
+              name="notes"
+              rows="3"
+              placeholder="Recent hikes, preferred month, or gear questions..."
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-accent btn-full">Request Expedition Dossier</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>RidgeLine Expeditions</strong>
+        <p>Human-powered mountain, fjord, and desert guiding since 2016.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#expeditions">Expeditions</a>
+        <a href="#disciplines">Disciplines</a>
+        <a href="#ethos">Ethos</a>
+        <a href="#faq">Readiness</a>
+        <a href="#book">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 RidgeLine Expeditions. Built with pure HTML &amp; CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
